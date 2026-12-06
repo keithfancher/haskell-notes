@@ -24,6 +24,7 @@ Haskell, so I'm probably wrong about everything. Sorry again!)
   * [Initial setup](#initial-setup)
   * [Testing it out](#testing-it-out)
   * ["Real" projects](#real-projects)
+  * [Update, 2026: The stack and cabal situation](#update-2026-the-stack-and-cabal-situation)
   * [A special note about stack install](#a-special-note-about-stack-install)
   * [Stackage](#stackage)
   * [One big fat Stack caveat: HLS issues](#one-big-fat-stack-caveat-hls-issues)
@@ -187,6 +188,10 @@ This may ultimately influence your decision to go with Stack or Cabal as a
 build system for your future projects. (That said, it shouldn't stop you with
 playing around with Stack for now.)
 
+**NOTE:** See ["Update, 2026"](#update-2026-the-stack-and-cabal-situation)
+section below for some updated recommendations re: the stack and cabal
+situation.
+
 Some other useful stuff:
 
 * [The Stack intro user guide](https://docs.haskellstack.org/en/stable/tutorial/)
@@ -199,6 +204,24 @@ Some other useful stuff:
   cabal?"](https://www.fpcomplete.com/blog/2015/06/why-is-stack-not-cabal/), a
   good article with some historical context for the whole stack/cabal
   situation.
+
+### Update, 2026: The `stack` and `cabal` situation
+
+**TL;DR:** As of now, I would still recommend `stack` to a beginner as the
+best way to get started with Haskell projects. But **I would recommend moving
+to `cabal` for "real" projects once you're comfortable with the ecosystem**.
+
+After *years* of using (and recommending) Stack, I have consistently run into
+a number Stack-specific issues that simply ruin the experience. I've
+stubbornly stuck with Stack because *in theory* it's my perfect build tool.
+But in practice, the downsides simply don't outweigh the upsides.
+
+As I mentioned above: for "real" projects, I would recommend using `cabal`
+(and `hpack`, which makes dealing with `.cabal` files way less tedious and
+error-prone). With a combination of `cabal`, `hpack`, `ghcup`, and a decent
+`Makefile`, you can pretty much get where you were with Stack, but *without*
+the additional Stack-specific headaches. (You can even still use Stackage
+snapshots, if you like!)
 
 ### A special note about `stack install`
 
