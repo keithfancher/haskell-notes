@@ -204,6 +204,10 @@ Some other useful stuff:
   cabal?"](https://www.fpcomplete.com/blog/2015/06/why-is-stack-not-cabal/), a
   good article with some historical context for the whole stack/cabal
   situation.
+* [A useful thread](https://discourse.haskell.org/t/stack-age-and-hls-workflow-s/15260/23)
+  on the Haskell discourse that summarizes how to get the most from a
+  Stack/ghcup/HLS setup. (TL;DR: Configure stack to install GHC via ghcup.
+  This is now ghcup's default.)
 
 ### Update, 2026: The `stack` and `cabal` situation
 
