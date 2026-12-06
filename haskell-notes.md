@@ -911,6 +911,24 @@ lenses for arbitrary types, without adding additional dependencies. Nice!
 
 ### Stack traces?
 
+**Update:** Thanks very much to [@unhammer](https://github.com/unhammer) for
+taking the time to [point me in the right direction](https://github.com/keithfancher/haskell-notes/issues/1)
+re: Haskell stack traces. I'm just going to quote their post directly here:
+
+> you may be interested in
+> [HasCallStack](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/callstack.html)
+> (also a [blog post](https://maksbotan.github.io/posts/2021-01-20-callstacks.html) if you prefer those over manuals)
+> This does require annotating functions with an extra constraint, but I find it useful for things at the edges of the system (DB, network calls).
+>
+> (Someone made a [plugin](https://github.com/waddlaw/haskell-stack-trace-plugin) that automatically adds it, I haven't tried.)
+>
+> [As of 9.10, ghc automatically adds traces to exceptions](https://github.com/ghc-proposals/ghc-proposals/blob/master/proposals/0330-exception-backtraces.rst).
+
+The final bit there, added later via an edit -- that GHC automatically adds
+traces to exceptions as of version 9.10 -- is beautiful news indeed! 🎉
+
+**Below follows the original section on stack traces.**
+
 By default, one doesn't seem to get stack traces with Haskell. (Maybe this has
 something to do with lazy eval? I don't know.) You'll get a one-line error and
 maybe the line number of the initial source of the error (i.e. the unit test
