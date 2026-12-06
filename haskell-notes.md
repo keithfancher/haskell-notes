@@ -1293,6 +1293,9 @@ pretty magical. Give it a shot.
   Some good opinionated best-practices.
 * [A massive SO post](https://stackoverflow.com/a/1016986) about "getting
   started with Haskell" that goes way beyond getting started!
+* [Joyful Haskell](https://joyful.com/Haskell): a fantastic resource for
+  finding other Haskell resources. (The [Haskell games](https://joyful.com/Haskell+games)
+  section in particular is awesome!)
 * [A clear explanation](https://stackoverflow.com/a/384919) about the
   differences between the `foldr`, `foldl`, and `foldl'` functions.
 
